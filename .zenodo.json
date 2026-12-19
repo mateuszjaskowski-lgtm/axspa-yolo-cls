@@ -1,0 +1,46 @@
+{
+  "title": "Radiographic Differentiation of Axial Spondyloarthritis and Degenerative Spinal Changes in Patients with Chronic Back Pain: Development and External Validation of a YOLO-Based Deep Learning Model",
+  "upload_type": "software",
+  "version": "2.1.1",
+  "publication_date": "2026-12-19",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Jaśkowski, Mateusz",
+      "affiliation": "Saint Lucas Hospital, Rheumatology Department, Konskie, Poland",
+      "orcid": "0009-0003-7303-9600"
+    },
+    {
+      "name": "Górski, Paweł",
+      "affiliation": "Saint Lucas Hospital, Radiology and Diagnostic Imaging Department, Konskie, Poland",
+      "orcid": "0009-0008-2389-7750"
+    },
+    {
+      "name": "Guzera, Zbigniew",
+      "affiliation": "Saint Lucas Hospital, Rheumatology Department, Konskie, Poland",
+      "orcid": "0009-0006-0263-0964"
+    },
+    {
+      "name": "Podgórski, Michał",
+      "affiliation": "Medical University of Lodz, III Department of Radiology and Diagnostic Imaging, Lodz, Poland",
+      "orcid": "0000-0003-4513-0602"
+    }
+  ],
+  "description": "<p>Reproducibility materials for Radiographic Differentiation of Axial Spondyloarthritis and Degenerative Spinal Changes in Patients with Chronic Back Pain: Development and External Validation of a YOLO-Based Deep Learning Model, prepared for Diagnostics.</p><p>Version 2.1.1 corrects the class description and cohort documentation. The four categories are normal morphology, osteophytes, parasyndesmophytes and syndesmophytes. A complete bone bridge was not required for classification as a syndesmophyte. Two radiologists established a consensus reference for radiographic morphology. The classes do not establish clinical diagnoses.</p><p>The retrospective cohort comprised 579 training and 95 validation images from Łódź and 150 external test images from Końskie. Suspected axSpA was part of the referral context but was not required for inclusion. The primary YOLO11l-cls model (seed 0) classified 138 of 150 external images correctly. Mean accuracy across five seeds was 88.4%. This documentation revision preserves the cohort, labels, splits, checkpoint hashes and all saved predictions.</p><p>The archive contains code, non-image results for 20 runs, the three exploratory analyses in Tables S7–S9, and supplementary methods and results with Figures S1–S3. It includes a reconstruction script and source ledger for Figure S4. Source radiographs, checkpoints and identifying documents are excluded. The corresponding author can provide prepared images and selected checkpoints on reasonable request.</p>",
+  "keywords": [
+    "axial spondyloarthritis",
+    "spinal radiography",
+    "morphology classification",
+    "deep learning",
+    "YOLO11",
+    "external evaluation",
+    "reproducibility"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mateuszjaskowski-lgtm/axspa-yolo-cls",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

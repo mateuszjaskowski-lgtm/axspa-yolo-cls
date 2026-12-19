@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+*.pt
+*.pth
+*.zip
+*.npz
+!analysis/**/val_predictions.npz
+!analysis/**/test_predictions.npz
+!additional_analyses/shape_sensitivity/gpu_results/*_predictions.npz
+!additional_analyses/shape_sensitivity/prior_cpu_attempt/results/original_predictions.npz
+!additional_analyses/shape_sensitivity/reference_source/analysis/yolo11l-cls/seed_0/test_predictions.npz
+private_data/
+private_cam_replay/
+reproduced_analysis/
+reproduced_figures/

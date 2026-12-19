@@ -1,0 +1,35 @@
+{
+  "materials_version": "2.1.1",
+  "documentation_updated": "2026-12-19",
+  "github_release": "v2.1.1",
+  "publication_status": "release_package",
+  "archiving_route": "GitHub release archived through the Zenodo integration.",
+  "zenodo_concept_doi": "10.5281/zenodo.22850851",
+  "manuscript_status": "Prepared for Diagnostics; journal publication or acceptance is not asserted.",
+  "scope": "Corrected syndesmophyte definition, cohort description, updated supplementary methods and figure labels. All original results retained.",
+  "accepted_cohort": {
+    "Lodz": 674,
+    "train": 579,
+    "internal_validation": 95,
+    "Konskie_external": 150,
+    "total": 824
+  },
+  "supplementary_pdf": "publication/supplementary_methods_results.pdf",
+  "cohort_record": "cohort_clarification_2026-11-01.json",
+  "additional_analyses": [
+    "additional_analyses/geometry_brightness",
+    "additional_analyses/reader_vs_own_consensus",
+    "additional_analyses/shape_sensitivity"
+  ],
+  "original_predictions_labels_partitions_checkpoint_hashes_changed": false,
+  "original_execution_records_preserved": true,
+  "source_PNGs_included": false,
+  "checkpoint_binaries_included": false,
+  "private_CAM_pixels_or_arrays_included": false,
+  "source_PNG_and_checkpoint_access": "Available from the corresponding author on reasonable request.",
+  "version_specific_doi_status": "Use the version DOI displayed on the Zenodo record for this release. The concept DOI identifies the series.",
+  "figure5_source_verification": "eigen_cam/source_png_verification_2026-10-25.json",
+  "reader_agreement_source": "analysis/reader_agreement_summary.json",
+  "review_revision": "RELEASE_NOTES.md",
+  "figure_revision": "figure_revision/README.txt"
+}
